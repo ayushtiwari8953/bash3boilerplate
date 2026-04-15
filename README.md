@@ -26,17 +26,15 @@ When hacking up Bash scripts, there are often things such as logging or command-
 Here's an attempt to bundle those things in a generalized way so that
 they are reusable as-is in most scripts.
 
-We call it "BASH3 Boilerplate" or b3bp for short.
+This is called "BASH3 Boilerplate", or b3bp for short.
 
 ## Goals
 
-Delete-Key-**Friendly**. Instead of introducing packages, includes, compilers, etc., we propose using [`main.sh`](https://bash3boilerplate.sh/main.sh) as a base and removing the parts you don't need.
-While this may feel a bit archaic at first, it is exactly the strength of Bash scripts that we should want to embrace.
+Delete-key friendly. Instead of introducing external packages, includes, or compilers, this project uses main.sh as a base. You can simply remove the parts you don't need.
 
-**Portable**. We are targeting Bash 3 (OSX still ships
-with 3, for instance). If you are going to ask people to install
-Bash 4 first, you might as well pick a more advanced language as a
-dependency.
+While this approach may feel a bit unconventional at first, it reflects the simplicity and flexibility that Bash scripting is known for.
+
+Portable. This project targets Bash 3 (for example, macOS still ships with it). Requiring Bash 4 would introduce unnecessary dependencies, at which point a more advanced language might be a better choice.
 
 ## Features
 
